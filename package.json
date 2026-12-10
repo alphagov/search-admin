@@ -14,11 +14,6 @@
       "browser"
     ]
   },
-  "eslintConfig": {
-    "rules": {
-      "no-var": 0
-    }
-  },
   "stylelint": {
     "extends": "stylelint-config-gds/scss"
   },
