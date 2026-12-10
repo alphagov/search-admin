@@ -9,11 +9,6 @@
     "lint:js": "standard 'app/assets/javascripts/**/*.js'",
     "lint:scss": "stylelint app/assets/stylesheets/"
   },
-  "standardx": {
-    "env": {
-      "browser": true
-    }
-  },
   "standard": {
     "env": [
       "browser"
@@ -29,7 +24,6 @@
   },
   "devDependencies": {
     "standard": "^17.1.2",
-    "standardx": "^7.0.0",
     "stylelint": "^17.16.0",
     "stylelint-config-gds": "^3.0.0"
   },
